@@ -37,5 +37,13 @@
   {"date": "2026-11-16", "source": "Expedia", "cabin": "Ocean view", "price": 1096, "tax": "incl", "perks": "60% off 2nd guest; up to $100 OBC (ends 11/30); up to $900 instant savings (ends 11/16); 10% off excursions"},
   {"date": "2026-11-16", "source": "Expedia", "cabin": "Interior", "price": 961, "tax": "incl", "perks": "60% off 2nd guest; up to $100 OBC (ends 11/30); up to $900 instant savings (ends 11/16); 10% off excursions"},
   {"date": "2026-11-16", "source": "Expedia", "cabin": "Suite", "price": 2484, "tax": "incl", "perks": "60% off 2nd guest; up to $100 OBC (ends 11/30); up to $900 instant savings (ends 11/16); 10% off excursions"},
-  {"date": "2026-11-16", "source": "iCruise", "cabin": "Interior", "price": 961, "tax": "incl", "perks": "'from' price (lowest cabin); $50 OBC early booking; BOGO 60% off; kids sail free; up to $150 OBC; up to $900 instant savings"}
+  {"date": "2026-11-16", "source": "iCruise", "cabin": "Interior", "price": 961, "tax": "incl", "perks": "'from' price (lowest cabin); $50 OBC early booking; BOGO 60% off; kids sail free; up to $150 OBC; up to $900 instant savings"},
+  {"date": "2026-11-30", "source": "Royal Caribbean", "cabin": "Balcony", "price": 1131, "tax": "incl", "perks": "Black Friday Mega Sale; Early Booking Bonus"},
+  {"date": "2026-11-30", "source": "Royal Caribbean", "cabin": "Ocean view", "price": 1096, "tax": "incl", "perks": "Black Friday Mega Sale; Early Booking Bonus"},
+  {"date": "2026-11-30", "source": "Royal Caribbean", "cabin": "Interior", "price": 961, "tax": "incl", "perks": "Black Friday Mega Sale; Early Booking Bonus"},
+  {"date": "2026-11-30", "source": "Royal Caribbean", "cabin": "Suite", "price": 2434, "tax": "incl", "perks": "Black Friday Mega Sale; Early Booking Bonus"},
+  {"date": "2026-11-30", "source": "Expedia", "cabin": "Balcony", "price": 1131, "tax": "incl", "perks": "Exclusive $50 OBC; 60% off 2nd guest; up to $100 OBC (ends 11/30); up to $1000 instant savings (ends 11/30); 10% off excursions"},
+  {"date": "2026-11-30", "source": "Expedia", "cabin": "Ocean view", "price": 1096, "tax": "incl", "perks": "Exclusive $50 OBC; 60% off 2nd guest; up to $100 OBC (ends 11/30); up to $1000 instant savings (ends 11/30); 10% off excursions"},
+  {"date": "2026-11-30", "source": "Expedia", "cabin": "Interior", "price": 961, "tax": "incl", "perks": "Exclusive $50 OBC; 60% off 2nd guest; up to $100 OBC (ends 11/30); up to $1000 instant savings (ends 11/30); 10% off excursions"},
+  {"date": "2026-11-30", "source": "Expedia", "cabin": "Suite", "price": 2434, "tax": "incl", "perks": "Exclusive $50 OBC; 60% off 2nd guest; up to $100 OBC (ends 11/30); up to $1000 instant savings (ends 11/30); 10% off excursions"}
 ]
