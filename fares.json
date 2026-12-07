@@ -45,5 +45,17 @@
   {"date": "2026-11-30", "source": "Expedia", "cabin": "Balcony", "price": 1131, "tax": "incl", "perks": "Exclusive $50 OBC; 60% off 2nd guest; up to $100 OBC (ends 11/30); up to $1000 instant savings (ends 11/30); 10% off excursions"},
   {"date": "2026-11-30", "source": "Expedia", "cabin": "Ocean view", "price": 1096, "tax": "incl", "perks": "Exclusive $50 OBC; 60% off 2nd guest; up to $100 OBC (ends 11/30); up to $1000 instant savings (ends 11/30); 10% off excursions"},
   {"date": "2026-11-30", "source": "Expedia", "cabin": "Interior", "price": 961, "tax": "incl", "perks": "Exclusive $50 OBC; 60% off 2nd guest; up to $100 OBC (ends 11/30); up to $1000 instant savings (ends 11/30); 10% off excursions"},
-  {"date": "2026-11-30", "source": "Expedia", "cabin": "Suite", "price": 2434, "tax": "incl", "perks": "Exclusive $50 OBC; 60% off 2nd guest; up to $100 OBC (ends 11/30); up to $1000 instant savings (ends 11/30); 10% off excursions"}
+  {"date": "2026-11-30", "source": "Expedia", "cabin": "Suite", "price": 2434, "tax": "incl", "perks": "Exclusive $50 OBC; 60% off 2nd guest; up to $100 OBC (ends 11/30); up to $1000 instant savings (ends 11/30); 10% off excursions"},
+  {"date": "2026-12-07", "source": "Royal Caribbean", "cabin": "Balcony", "price": 1131, "tax": "incl", "perks": "Early Booking Bonus"},
+  {"date": "2026-12-07", "source": "Royal Caribbean", "cabin": "Ocean view", "price": 1096, "tax": "incl", "perks": "Early Booking Bonus"},
+  {"date": "2026-12-07", "source": "Royal Caribbean", "cabin": "Interior", "price": 961, "tax": "incl", "perks": "Early Booking Bonus"},
+  {"date": "2026-12-07", "source": "Royal Caribbean", "cabin": "Suite", "price": 2394, "tax": "incl", "perks": "Early Booking Bonus"},
+  {"date": "2026-12-07", "source": "Expedia", "cabin": "Balcony", "price": 1131, "tax": "incl", "perks": "Exclusive $50 OBC; 60% off 2nd guest; up to $900 instant savings (ends 12/7); 10% off excursions"},
+  {"date": "2026-12-07", "source": "Expedia", "cabin": "Ocean view", "price": 1096, "tax": "incl", "perks": "Exclusive $50 OBC; 60% off 2nd guest; up to $900 instant savings (ends 12/7); 10% off excursions"},
+  {"date": "2026-12-07", "source": "Expedia", "cabin": "Interior", "price": 961, "tax": "incl", "perks": "Exclusive $50 OBC; 60% off 2nd guest; up to $900 instant savings (ends 12/7); 10% off excursions"},
+  {"date": "2026-12-07", "source": "Expedia", "cabin": "Suite", "price": 2393, "tax": "incl", "perks": "Exclusive $50 OBC; 60% off 2nd guest; up to $900 instant savings (ends 12/7); 10% off excursions"},
+  {"date": "2026-12-07", "source": "Costco Travel", "cabin": "Balcony", "price": 1130, "tax": "incl", "perks": "Costco: taxes/fees $154 pp included; ~2% Executive reward (~$19); Shop Card not itemized on result card"},
+  {"date": "2026-12-07", "source": "Costco Travel", "cabin": "Ocean view", "price": 1095, "tax": "incl", "perks": "Costco: taxes/fees $154 pp included; ~2% Executive reward (~$19); Shop Card not itemized on result card"},
+  {"date": "2026-12-07", "source": "Costco Travel", "cabin": "Interior", "price": 960, "tax": "incl", "perks": "Costco: taxes/fees $154 pp included; ~2% Executive reward (~$19); Shop Card not itemized on result card"},
+  {"date": "2026-12-07", "source": "Costco Travel", "cabin": "Suite", "price": 2392, "tax": "incl", "perks": "Costco: taxes/fees $154 pp included; ~2% Executive reward (~$19); Shop Card not itemized on result card"}
 ]
